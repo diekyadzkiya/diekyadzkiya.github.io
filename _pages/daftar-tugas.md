@@ -61,6 +61,7 @@ description: beberapa hal yang ingin dikerjakan
   <li>PLN: Putra Bangsa 14307268145, Sadang Serang 01115122481</li>
   <li>Transfer Faiq dan Millah</li>
   <li>Rekap keuangan pondok pesantren</li>
+  <li>Cetak buku rekening BSI Thuba</li>
 </ul>
 
 # Lainnya
