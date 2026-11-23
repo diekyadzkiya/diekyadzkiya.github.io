@@ -15,6 +15,16 @@ description: tuan rumah penyelenggaraan
   </thead>
   <tbody>
     <tr>
+      <td>22/11/2026</td>
+      <td>Bpk Misbah</td>
+      <td>Putra Bangsa 3 Blok D RT 09</td>
+    </tr>
+    <tr>
+      <td>19/11/2026</td>
+      <td>Bpk Sutrisno</td>
+      <td>Putra Bangsa 4 RT 03/RW 02</td>
+    </tr>
+    <tr>
       <td>08/11/2026</td>
       <td>Bpk Subandi</td>
       <td>Putra Bangsa 3 Blok B No. 8</td>
