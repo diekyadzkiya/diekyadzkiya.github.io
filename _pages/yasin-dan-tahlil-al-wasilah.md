@@ -15,6 +15,11 @@ description: tuan rumah penyelenggaraan
   </thead>
   <tbody>
     <tr>
+      <td>29/11/2026</td>
+      <td>Musholla An-Nur</td>
+      <td>Putra Bangsa</td>
+    </tr>
+    <tr>
       <td>22/11/2026</td>
       <td>Bpk Misbah</td>
       <td>Putra Bangsa 3 Blok D RT 09</td>
