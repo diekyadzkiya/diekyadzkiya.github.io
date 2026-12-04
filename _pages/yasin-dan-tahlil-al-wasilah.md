@@ -15,6 +15,11 @@ description: tuan rumah penyelenggaraan
   </thead>
   <tbody>
     <tr>
+      <td>05/12/2026</td>
+      <td>Bpk Musa Harel</td>
+      <td>Putra bangsa Gang 6 RT 03 RW 02</td>
+    </tr>
+    <tr>
       <td>29/11/2026</td>
       <td>Musholla An-Nur</td>
       <td>Putra Bangsa</td>
