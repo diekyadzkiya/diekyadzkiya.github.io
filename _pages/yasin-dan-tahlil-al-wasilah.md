@@ -15,6 +15,11 @@ description: tuan rumah penyelenggaraan
   </thead>
   <tbody>
     <tr>
+      <td>20/12/2026</td>
+      <td>Bpk Slamet</td>
+      <td>Putra Bangsa 3 Blok B No 19</td>
+    </tr>
+    <tr>
       <td>13/12/2026</td>
       <td>Musholla An-Nur</td>
       <td>Putra Bangsa</td>
