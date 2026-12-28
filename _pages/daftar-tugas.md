@@ -52,7 +52,7 @@ description: beberapa hal yang ingin dikerjakan
 # Rutin
 
 <ul>
-  <li>Minggu: isi paket internet modem 0856 4548 5093</li>
+  <li>Paket internet modem 0856 4548 5093 (Minggu)</li>
   <li>Indihome 1523 1024 8896 (BSINet: Pembayaran, Internet / TV Kabel, Indihome)</li>
   <li>Kendaraan: Pajak, SIM</li>
   <li>PBB: Putra Bangsa 357804000601503620, Taman Gunung Anyar 357804200401314960, Lingkar Timur 351507000600504780 (Mei 2027)</li>
